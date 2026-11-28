@@ -327,6 +327,7 @@ The project can be deployed on platforms such as:
 - Fly.io
 - Docker
 - Hugging Face Spaces
+- Vercel
 
 Deployment requires:
 
